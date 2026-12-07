@@ -1,2 +1,3 @@
-# apc-media-pack-b
-APC presidential media pack files, Days 4-5
+# APC Media Pack, Day 1 files
+
+Served to https://gbozagbosa.github.io/apc-media-pack/
